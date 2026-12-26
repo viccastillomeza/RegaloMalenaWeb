@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para María Elena | Nuestra Historia</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuente moderna de Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Pantalla de bienvenida -->
+    <div id="welcome-screen" class="welcome-screen">
+        <div class="welcome-box">
+            <h2>Tengo una sorpresa para ti, Maria Elena ❤️</h2>
+            <p>Sube un poquito el volumen...</p>
+            <button id="enter-btn" class="btn-primary">Abrir sorpresa</button>
+        </div>
+    </div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Para tí mi amor, Maria Elena ❤️</h1>
+            <p>Casi 20 años escribiendo nuestra historia juntos, y lo mejor todavía está por venir.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- SECCIÓN 1: CUENTA REGRESIVA -->
+        <section class="card countdown-section">
+            <h2>Cuenta regresiva para nuestro nuevo hogar</h2>
+            <p class="subtitle">Rumbo al 31 mayo del 2027</p>
+            <div class="countdown-grid">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Días</small>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Horas</small>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Min</small>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seg</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: MENSAJES ALEATORIOS -->
+        <section class="card message-section">
+            <h2>Por si hoy tuviste un día largo...</h2>
+            <div id="random-message" class="message-box">
+                Presiona el botón cuando necesites recordar cuánto te amo.
+            </div>
+            <button id="btn-message" class="btn-primary">Ver un mensaje</button>
+        </section>
+
+        <!-- SECCIÓN 3: LÍNEA DE TIEMPO -->
+        <section class="timeline-section">
+            <h2>Nuestra Línea de Tiempo</h2>
+            <p class="subtitle">Toca cualquier momento para ver la foto 📸</p>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card clickable" data-img="img/comienzo.jpg"
+                        data-caption="Donde empezó nuestra historia">
+                        <span class="date">El Comienzo - Junio 2007
+                        </span>
+                        <h3>Casi 20 años juntos</h3>
+                        <p>Donde empezó todo. Gracias por elegirme día tras día desde entonces.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card clickable" data-img="img/boda.jpg"
+                        data-caption="Nuestro matrimonio en 2018">
+                        <span class="date">2018</span>
+                        <h3>Nos casamos</h3>
+                        <p>8 años de matrimonio (y contando) formando un gran equipo en las buenas y en los turnos
+                            pesados.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card clickable" data-img="img/maia-aria.jpg"
+                        data-caption="Nuestra familia">
+                        <span class="date">Familia</span>
+                        <h3>Llegaron Maia y Aria</h3>
+                        <p>Nuestras dos razones para esforzarnos cada día.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card clickable" data-img="img/familia.jpg"
+                        data-caption="Momentos en Familia">
+                        <span class="date">Junio 2025</span>
+                        <h3>Momentos en Familia</h3>
+                        <p>Días distintos juntos antes de volver a la rutina.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card clickable" data-img="img/pucallpa.jpg"
+                        data-caption="Yarinacocha, Pucallpa">
+                        <span class="date">Agosto 2026</span>
+                        <h3>Aventura en Pucallpa</h3>
+                        <p>Un viaje inolvidable con Maia y Aria entre la laguna de Yarinacocha y risas en familia.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card clickable" data-img="img/depa.jpg"
+                        data-caption="Nuestro próximo hogar">
+                        <span class="date">Marzo 2027</span>
+                        <h3>Nuestro Depa Nuevo</h3>
+                        <p>El próximo gran capítulo: un nuevo espacio en Av. Venezuela para seguir viendo crecer a
+                            nuestras hijas.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL PARA MOSTRAR LA IMAGEN AL HACER CLICK -->
+    <div id="photo-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="Recuerdo">
+            <p id="modal-caption"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Hecho con código y mucho amor por Victor • Diciembre 2026</p>
+    </footer>
+    <!-- Audio de fondo -->
+    <audio id="bg-music" loop>
+        <source src="audio/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Botón flotante -->
+    <button id="music-toggle" class="music-btn" title="Reproducir / Pausar música">
+        🎵
+    </button>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
